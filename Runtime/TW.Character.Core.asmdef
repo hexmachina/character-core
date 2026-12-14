@@ -1,0 +1,17 @@
+{
+    "name": "CharacterCore",
+    "rootNamespace": "TW.Character.Core",
+    "references": [
+        "GUID:a52205e7ac412bf49a6e469ab6e6e08c",
+        "GUID:8c4dd21966739024fbd72155091d199e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

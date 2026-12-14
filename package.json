@@ -1,0 +1,11 @@
+{
+    "name": "com.tw.character-core",
+    "version": "1.0.0",
+    "unity": "6000.0",
+    "displayName": "TW Character Core",
+    "description": "Character Controller.",
+    "author": {
+        "name": "Tom Wilhelm",
+        "url": "https://www.tom-wilhelm.com"
+    }
+}
